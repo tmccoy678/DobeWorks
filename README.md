@@ -52,7 +52,7 @@ The September image is a surviving contemporaneous screenshot from the discussio
 
 DobeWorks and DEGS are my personal engineering system for methodological systems, software, research infrastructure, and special projects.
 
-If you would like to discuss DobeWorks and/or DEGS privately, please email me at: tmccoy678@gmail.com.
+For ordinary questions, use the repository's issues. For sensitive matters, follow [SECURITY.md](SECURITY.md) without placing private details in a public report.
 
 Thank you,
 
